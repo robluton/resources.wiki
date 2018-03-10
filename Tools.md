@@ -1,5 +1,5 @@
 Temp Email 
-*https://getnada.com/
+* https://getnada.com/
 
 React Sandbox
 * https://codesandbox.io
