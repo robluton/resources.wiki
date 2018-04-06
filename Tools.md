@@ -1,8 +1,5 @@
-Temp Email 
-* https://getnada.com/
+Temp Email https://getnada.com/
 
-React Sandbox
-* https://codesandbox.io
+React Sandbox https://codesandbox.io
 
-Code Improvement
-* http://exercism.io/
+Code Improvement http://exercism.io/
