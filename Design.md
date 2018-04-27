@@ -1,1 +1,3 @@
 http://sketchrunner.com/ - spotlight for sketch
+
+https://tympanus.net/Development/SearchUIEffects/index3.html - cool search demos
