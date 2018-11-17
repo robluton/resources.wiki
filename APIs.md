@@ -8,6 +8,8 @@ AI: https://wit.ai/
 
 NLP: https://developer.aylien.com/signup
 
+NLP: https://dandelion.eu/profile/plans-and-pricing/
+
 Data Sources: https://piktochart.com/blog/8-useful-databases-to-dig-for-data/
 
 Craigs List: search with rss format returned: https://austin.craigslist.org/search/sss?format=rss&query=table
