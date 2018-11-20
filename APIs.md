@@ -21,3 +21,5 @@ Shootings Data: https://en.wikipedia.org/wiki/Spree_killer
 Food and Drugs: https://open.fda.gov/apis/try-the-api/
 
 words: https://wordnet.princeton.edu/
+
+datamuse (words): datamuse.com
