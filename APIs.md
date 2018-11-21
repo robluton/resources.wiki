@@ -23,3 +23,5 @@ Food and Drugs: https://open.fda.gov/apis/try-the-api/
 words: https://wordnet.princeton.edu/
 
 datamuse (words): datamuse.com
+
+images/videos: https://pixabay.com/api/docs/
